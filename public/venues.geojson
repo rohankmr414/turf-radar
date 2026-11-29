@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-11-28T08:39:46.837Z",
+  "updatedAt": "2026-11-29T08:15:39.663Z",
   "features": [
     {
       "type": "Feature",
@@ -4031,7 +4031,7 @@
         "address": "1st Cross Rd, VGP Layout, Kudlu",
         "city": "Bengaluru",
         "slug": "smash-sprint-kudlu-bengaluru",
-        "rating": 3.3,
+        "rating": 3.2,
         "bookable": true,
         "minPrice": 900,
         "charts": [
@@ -10002,11 +10002,11 @@
       },
       "properties": {
         "id": "73a34e50-997c-4b91-a145-6187c81604e4",
-        "name": "Phoenix Play Arena",
+        "name": "BYSS Phoenix Play Arena",
         "area": "Devasandra",
         "address": "113, 3rd Cross Rd, Sallappa Layout, Hale Devasandra, Krishnarajapuram, Bengaluru, Karnataka - 560036",
         "city": "Bengaluru",
-        "slug": "phoenix-play-arena-devasandra-bengaluru",
+        "slug": "byss-phoenix-play-arena-devasandra-bengaluru",
         "rating": 5,
         "bookable": true,
         "minPrice": 600,
@@ -19189,7 +19189,7 @@
         "address": "16/17, Dattatreya Nagar, Banashankari 3rd Stage, Hosakerehalli, Bengaluru, Karnataka - 560085",
         "city": "Bengaluru",
         "slug": "sprintplay-sports-arena-hosakerehalli-bengaluru",
-        "rating": 4.6,
+        "rating": 4.5,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -31934,7 +31934,7 @@
         "slug": "dink-and-drive-kengeri-satellite-town-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1,
+        "minPrice": 2,
         "charts": [
           {
             "name": "Football 7 a side \n(Applicable: 28th Nov - 29th Nov)",
@@ -31944,7 +31944,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1
+                    "price": 2
                   }
                 ]
               }
@@ -34266,7 +34266,7 @@
         "address": "QP92+38F, Chandapura - Anekal Road, Marsur, Naganaikanahalli, Karnataka - 562107",
         "city": "Bengaluru",
         "slug": "sportsarc-sports-arena-chandapura-bengaluru",
-        "rating": 4.5,
+        "rating": 4.4,
         "bookable": true,
         "minPrice": 800,
         "charts": [
