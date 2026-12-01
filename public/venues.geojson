@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-11-30T09:23:02.466Z",
+  "updatedAt": "2026-12-01T16:57:48.620Z",
   "features": [
     {
       "type": "Feature",
@@ -5022,17 +5022,26 @@
         "slug": "cmr-sports-hub-hongasandra-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 2500,
+        "minPrice": 1500,
         "charts": [
           {
             "name": "Football 7 a side",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Friday",
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
-                    "price": 2500
+                    "price": 1500
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 2000
                   }
                 ]
               },
@@ -5041,7 +5050,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
-                    "price": 2500
+                    "price": 2000
                   }
                 ]
               }
@@ -8868,20 +8877,6 @@
         "bookable": true,
         "minPrice": 499,
         "charts": [
-          {
-            "name": "Football 7 a side \n(Applicable: 14th Nov - 30th Nov)",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 499
-                  }
-                ]
-              }
-            ]
-          },
           {
             "name": "Football 7 a side",
             "days": [
@@ -15661,7 +15656,7 @@
         "minPrice": 600,
         "charts": [
           {
-            "name": "Football Medium \n(Applicable: 5th Oct - 30th Nov)",
+            "name": "Football Medium \n(Applicable: 5th Oct - 31st Dec)",
             "days": [
               {
                 "day": "Monday",
@@ -25188,50 +25183,29 @@
         "slug": "sportingo-rajarajeshwari-nagar-bengaluru",
         "rating": 3.7,
         "bookable": true,
-        "minPrice": 1000,
+        "minPrice": 900,
         "charts": [
           {
             "name": "Football 4 a side",
             "days": [
               {
-                "day": "Monday - Thursday",
+                "day": "Monday - Sunday",
                 "times": [
                   {
                     "time": "12:00 AM - 06:00 AM",
-                    "price": 2000
+                    "price": 1600
                   },
                   {
                     "time": "06:00 AM - 06:00 PM",
+                    "price": 900
+                  },
+                  {
+                    "time": "06:00 PM - 10:00 PM",
                     "price": 1000
                   },
                   {
-                    "time": "06:00 PM - 10:00 PM",
-                    "price": 1200
-                  },
-                  {
                     "time": "10:00 PM - 12:00 AM",
-                    "price": 2000
-                  }
-                ]
-              },
-              {
-                "day": "Friday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 06:00 AM",
-                    "price": 2000
-                  },
-                  {
-                    "time": "06:00 AM - 06:00 PM",
-                    "price": 1200
-                  },
-                  {
-                    "time": "06:00 PM - 10:00 PM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "10:00 PM - 12:00 AM",
-                    "price": 2000
+                    "price": 1600
                   }
                 ]
               },
@@ -25240,22 +25214,22 @@
                 "times": [
                   {
                     "time": "12:00 AM - 06:00 AM",
-                    "price": 2000
+                    "price": 1600
                   },
                   {
                     "time": "06:00 AM - 10:00 PM",
-                    "price": 1300
+                    "price": 1200
                   },
                   {
                     "time": "10:00 PM - 12:00 AM",
-                    "price": 2000
+                    "price": 1600
                   }
                 ]
               }
             ]
           }
         ],
-        "marker-color": "#e7953a"
+        "marker-color": "#438df4"
       }
     },
     {
@@ -30513,37 +30487,6 @@
         "bookable": true,
         "minPrice": 800,
         "charts": [
-          {
-            "name": "Football 7 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 06:00 PM",
-                    "price": 1600
-                  },
-                  {
-                    "time": "06:00 PM - 11:00 PM",
-                    "price": 2000
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "06:00 AM - 06:00 PM",
-                    "price": 1500
-                  },
-                  {
-                    "time": "06:00 PM - 11:00 PM",
-                    "price": 1900
-                  }
-                ]
-              }
-            ]
-          },
           {
             "name": "Football 5 a side",
             "days": [
@@ -36340,7 +36283,7 @@
         "slug": "friends-arena-acharya-college-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1100,
+        "minPrice": 1200,
         "charts": [
           {
             "name": "Football 8a side",
@@ -36350,15 +36293,15 @@
                 "times": [
                   {
                     "time": "12:00 AM - 06:00 AM",
-                    "price": 1300
+                    "price": 1400
                   },
                   {
                     "time": "06:00 AM - 06:00 PM",
-                    "price": 1100
+                    "price": 1200
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 1300
+                    "price": 1400
                   }
                 ]
               },
@@ -36366,8 +36309,16 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1300
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 1400
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1200
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1400
                   }
                 ]
               }
