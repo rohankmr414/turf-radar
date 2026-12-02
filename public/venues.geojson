@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-01T16:57:48.620Z",
+  "updatedAt": "2026-12-02T22:19:41.593Z",
   "features": [
     {
       "type": "Feature",
@@ -1653,6 +1653,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.69350308465663,
+          12.953414016395044
+        ]
+      },
+      "properties": {
+        "id": "8fc136dd-512c-4c6a-9df7-c2f9e0770d2c",
+        "name": "MVJ International School",
+        "area": "Marathahalli",
+        "address": "MVJ International School, Chowdeshwari Temple Road, Marathahalli Village, Marathahalli, Bengaluru, Karnataka - 560037",
+        "city": "Bengaluru",
+        "slug": "mvj-international-school-marathahalli-bengaluru",
+        "rating": 0,
+        "bookable": false,
+        "minPrice": null,
+        "charts": [],
+        "marker-color": "#8290a3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.69314,
           12.931744
         ]
@@ -2807,6 +2830,99 @@
         ]
       },
       "properties": {
+        "id": "7339d09a-aeb6-4b98-989e-6fdca17d7f61",
+        "name": "Tiger 5 Dairy Circle - Facility A (Elevator 29)",
+        "area": "Bannerghatta Road",
+        "address": "4/1, Bannerghatta Main Road, Bhavani Nagar, S.G. Palya, Bengaluru, Karnataka 560029",
+        "city": "Bengaluru",
+        "slug": "tiger-5-dairy-circle-facility-a-elevator-29-bannerghatta-road-bengaluru",
+        "rating": 3.9,
+        "bookable": true,
+        "minPrice": 1200,
+        "charts": [
+          {
+            "name": "Football 4 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1200
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 6 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 2800
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 2800
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60344483320864,
+          12.932795170805665
+        ]
+      },
+      "properties": {
         "id": "2371080a-f009-401b-9f03-98b2d36914d7",
         "name": "Tiger 5 Dairy Circle - Facility B (Elevator 30/31)",
         "area": "Bannerghatta Road",
@@ -2897,99 +3013,6 @@
           }
         ],
         "marker-color": "#26a879"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.60344483320864,
-          12.932795170805665
-        ]
-      },
-      "properties": {
-        "id": "7339d09a-aeb6-4b98-989e-6fdca17d7f61",
-        "name": "Tiger 5 Dairy Circle - Facility A (Elevator 29)",
-        "area": "Bannerghatta Road",
-        "address": "4/1, Bannerghatta Main Road, Bhavani Nagar, S.G. Palya, Bengaluru, Karnataka 560029",
-        "city": "Bengaluru",
-        "slug": "tiger-5-dairy-circle-facility-a-elevator-29-bannerghatta-road-bengaluru",
-        "rating": 3.9,
-        "bookable": true,
-        "minPrice": 1200,
-        "charts": [
-          {
-            "name": "Football 4 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1200
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1200
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Football 6 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1600
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1600
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Football 7 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 2800
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 2800
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "marker-color": "#e7953a"
       }
     },
     {
@@ -4324,7 +4347,7 @@
         "slug": "wally-sports-haralur-bengaluru",
         "rating": 4.3,
         "bookable": true,
-        "minPrice": 800,
+        "minPrice": 700,
         "charts": [
           {
             "name": "Football 5 a side Outdoor",
@@ -4334,7 +4357,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
-                    "price": 800
+                    "price": 700
                   }
                 ]
               },
@@ -4343,7 +4366,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
-                    "price": 800
+                    "price": 700
                   }
                 ]
               }
@@ -7137,17 +7160,26 @@
         "slug": "turf-n-smash-chikkanayakanahalli-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1500,
+        "minPrice": 900,
         "charts": [
           {
             "name": "Football 5 a side",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1500
+                    "price": 900
+                  }
+                ]
+              },
+              {
+                "day": "Friday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 1200
                   }
                 ]
               },
@@ -7156,7 +7188,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1500
+                    "price": 1200
                   }
                 ]
               }
@@ -7199,7 +7231,7 @@
             ]
           }
         ],
-        "marker-color": "#26a879"
+        "marker-color": "#438df4"
       }
     },
     {
@@ -10185,7 +10217,7 @@
             "name": "Football 6 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "06:00 AM - 09:00 AM",
@@ -10202,7 +10234,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -10225,7 +10257,7 @@
             "name": "Football 9 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "06:00 AM - 09:00 AM",
@@ -10242,7 +10274,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -18541,7 +18573,7 @@
         "address": "22, 6th Cross Road, kakathiya Nagar, Banashankari 3rd Stage, Chikkalasandra, Bengaluru, Karnataka - 560085",
         "city": "Bengaluru",
         "slug": "top-game-chikkalasandra-bengaluru",
-        "rating": 3.4,
+        "rating": 3.2,
         "bookable": true,
         "minPrice": 700,
         "charts": [
@@ -21309,7 +21341,7 @@
         "slug": "kms-sports-krishnarajapuram-bengaluru",
         "rating": 3.8,
         "bookable": true,
-        "minPrice": 500,
+        "minPrice": 750,
         "charts": [
           {
             "name": "Football 6 a side",
@@ -21319,7 +21351,7 @@
                 "times": [
                   {
                     "time": "07:00 AM - 11:00 PM",
-                    "price": 500
+                    "price": 750
                   }
                 ]
               },
@@ -21328,7 +21360,7 @@
                 "times": [
                   {
                     "time": "07:00 AM - 11:00 PM",
-                    "price": 900
+                    "price": 1000
                   }
                 ]
               },
@@ -21337,7 +21369,7 @@
                 "times": [
                   {
                     "time": "07:00 AM - 11:00 PM",
-                    "price": 900
+                    "price": 1000
                   }
                 ]
               }
@@ -25061,8 +25093,8 @@
                     "price": 1000
                   },
                   {
-                    "time": "06:00 PM - 11:00 PM",
-                    "price": 1100
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1200
                   }
                 ]
               },
@@ -25074,8 +25106,8 @@
                     "price": 1000
                   },
                   {
-                    "time": "06:00 PM - 11:00 PM",
-                    "price": 1100
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1200
                   }
                 ]
               }
@@ -30582,7 +30614,7 @@
         "slug": "densparq-multi-sports-centre-bidarahalli-hobli-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 99,
+        "minPrice": 1000,
         "charts": [
           {
             "name": "Football 7 a side",
@@ -30592,15 +30624,15 @@
                 "times": [
                   {
                     "time": "06:00 AM - 10:00 AM",
-                    "price": 1600
+                    "price": 1000
                   },
                   {
-                    "time": "10:00 AM - 05:00 PM",
-                    "price": 99
+                    "time": "10:00 AM - 04:00 PM",
+                    "price": 1000
                   },
                   {
-                    "time": "05:00 PM - 12:00 AM",
-                    "price": 1600
+                    "time": "04:00 PM - 12:00 AM",
+                    "price": 1000
                   }
                 ]
               },
@@ -30628,16 +30660,7 @@
             "name": "Football 9 a side",
             "days": [
               {
-                "day": "Monday - Friday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 12:00 AM",
-                    "price": 4800
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
+                "day": "Monday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -30657,7 +30680,7 @@
             ]
           }
         ],
-        "marker-color": "#438df4"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -32817,7 +32840,7 @@
         "address": "#189, DMM Garden, 5th Main, Vidyanagar, T Dasarahalli, Bangalore, Karnataka - 560057",
         "city": "Bengaluru",
         "slug": "am-sports-arena-dasarahalli-bengaluru",
-        "rating": 4.5,
+        "rating": 4.6,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
@@ -34276,7 +34299,7 @@
                   },
                   {
                     "time": "10:00 AM - 05:00 PM",
-                    "price": 1700
+                    "price": 1800
                   },
                   {
                     "time": "05:00 PM - 12:00 AM",
@@ -35715,7 +35738,7 @@
             "name": "Football 6 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
@@ -35724,7 +35747,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
@@ -36783,7 +36806,7 @@
             "name": "Football 11 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -36792,7 +36815,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -36815,7 +36838,7 @@
             "name": "Football 7 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -36824,7 +36847,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -36847,7 +36870,7 @@
             "name": "Football 5 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -36856,7 +36879,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 AM",
@@ -37183,7 +37206,7 @@
             "name": "Football 7 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Thursday",
                 "times": [
                   {
                     "time": "12:00 AM - 04:00 AM",
@@ -37208,7 +37231,7 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "12:00 AM - 04:00 AM",
