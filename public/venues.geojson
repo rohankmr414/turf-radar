@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-02T22:19:41.593Z",
+  "updatedAt": "2026-12-04T01:41:42.011Z",
   "features": [
     {
       "type": "Feature",
@@ -1512,6 +1512,15 @@
           {
             "name": "Football 6 a side",
             "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "02:00 PM - 09:00 PM",
+                    "price": 1800
+                  }
+                ]
+              },
               {
                 "day": "Saturday - Sunday",
                 "times": [
@@ -5246,7 +5255,7 @@
         "address": "11/2, behind Rohan Mihira apartments, Chinapanahalli Rd, Hanuma Reddy Layout, Chinnapanna Halli, Bengaluru, Karnataka 560037",
         "city": "Bengaluru",
         "slug": "machaxi-scooled-sports-centre-aecs-layout-bengaluru",
-        "rating": 4.6,
+        "rating": 4.5,
         "bookable": true,
         "minPrice": 1500,
         "charts": [
@@ -12068,7 +12077,7 @@
         "address": "Sy no 52 Next to Valmark Apas Apartment , Lake road Hulimavu, BTM 6th stage Bannerghatta Road Bengaluru - 560076",
         "city": "Bengaluru",
         "slug": "spectra-sports-arena-hulimavu-bengaluru",
-        "rating": 4.6,
+        "rating": 4.7,
         "bookable": true,
         "minPrice": 2000,
         "charts": [
@@ -16336,7 +16345,7 @@
         "address": "Hebron Enclave Rd, Green Woods Layout, Margondanahalli, Halehalli, Karnataka 560036",
         "city": "Bengaluru",
         "slug": "bengaluru-shooterz-sports-arena-ramamurthy-nagar-bengaluru",
-        "rating": 4,
+        "rating": 4.1,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
@@ -21894,7 +21903,7 @@
         "address": "Bidarahalli Hobli, Channasandra, Kadugodi, Bengaluru 560067",
         "city": "Bengaluru",
         "slug": "athliq-sports-arena-kadugodi-bengaluru",
-        "rating": 4.3,
+        "rating": 4.6,
         "bookable": true,
         "minPrice": 900,
         "charts": [
@@ -21958,7 +21967,7 @@
         "address": "#97/2, Krishnarajpuram Hobli, Thanisandra Village, Bangalore 560077.",
         "city": "Bengaluru",
         "slug": "gametime-thanisandra-bengaluru",
-        "rating": 3.3,
+        "rating": 3.4,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
@@ -24900,7 +24909,7 @@
         "slug": "3lok-football-fitness-hub-whitefield-bengaluru",
         "rating": 4.8,
         "bookable": true,
-        "minPrice": 1200,
+        "minPrice": 1400,
         "charts": [
           {
             "name": "Football 11 a side",
@@ -24910,7 +24919,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
-                    "price": 3750
+                    "price": 4000
                   }
                 ]
               },
@@ -24919,7 +24928,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
-                    "price": 4050
+                    "price": 4400
                   }
                 ]
               },
@@ -24942,7 +24951,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
-                    "price": 2250
+                    "price": 2500
                   }
                 ]
               },
@@ -24951,7 +24960,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
-                    "price": 2400
+                    "price": 3000
                   }
                 ]
               },
@@ -24974,7 +24983,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
-                    "price": 1200
+                    "price": 1600
                   }
                 ]
               },
@@ -24983,7 +24992,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
-                    "price": 1500
+                    "price": 2000
                   }
                 ]
               },
