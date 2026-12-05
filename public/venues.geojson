@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-04T01:41:42.011Z",
+  "updatedAt": "2026-12-05T08:44:03.249Z",
   "features": [
     {
       "type": "Feature",
@@ -2119,7 +2119,7 @@
                 "times": [
                   {
                     "time": "06:30 AM - 10:30 PM",
-                    "price": 899
+                    "price": 2000
                   }
                 ]
               },
@@ -2128,7 +2128,7 @@
                 "times": [
                   {
                     "time": "03:30 PM - 10:30 PM",
-                    "price": 899
+                    "price": 2000
                   }
                 ]
               },
@@ -2137,11 +2137,11 @@
                 "times": [
                   {
                     "time": "11:00 AM - 03:00 PM",
-                    "price": 899
+                    "price": 2000
                   },
                   {
                     "time": "07:00 PM - 10:00 PM",
-                    "price": 899
+                    "price": 2000
                   }
                 ]
               },
@@ -5747,7 +5747,7 @@
                 "day": "Monday - Thursday",
                 "times": [
                   {
-                    "time": "06:00 AM - 12:00 AM",
+                    "time": "05:00 AM - 10:30 PM",
                     "price": 1100
                   }
                 ]
@@ -5756,7 +5756,7 @@
                 "day": "Friday - Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 12:00 AM",
+                    "time": "05:00 AM - 10:30 PM",
                     "price": 1200
                   }
                 ]
@@ -5765,7 +5765,7 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "06:00 AM - 12:00 AM",
+                    "time": "05:00 AM - 10:30 PM",
                     "price": 1200
                   }
                 ]
@@ -21903,7 +21903,7 @@
         "address": "Bidarahalli Hobli, Channasandra, Kadugodi, Bengaluru 560067",
         "city": "Bengaluru",
         "slug": "athliq-sports-arena-kadugodi-bengaluru",
-        "rating": 4.6,
+        "rating": 4.7,
         "bookable": true,
         "minPrice": 900,
         "charts": [
@@ -23780,7 +23780,7 @@
         "address": "Hulimangala Road, Electronic City, Phase I, Vabasandra, Hulimangala, Karnataka 560105",
         "city": "Bengaluru",
         "slug": "thirteen-arena-electronic-city-phase-i-bengaluru",
-        "rating": 4,
+        "rating": 3.4,
         "bookable": true,
         "minPrice": 900,
         "charts": [
@@ -25890,7 +25890,7 @@
         "slug": "the-sports-villa-wave-zone-rajarajeshwari-nagar-bengaluru",
         "rating": 4.4,
         "bookable": true,
-        "minPrice": 799,
+        "minPrice": 750,
         "charts": [
           {
             "name": "Football 5 a side",
@@ -25900,7 +25900,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 04:00 PM",
-                    "price": 799
+                    "price": 750
                   },
                   {
                     "time": "04:00 PM - 10:00 PM",
@@ -28978,7 +28978,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 10:00 AM",
-                    "price": 2400
+                    "price": 2500
                   },
                   {
                     "time": "10:00 AM - 06:00 PM",
@@ -31313,7 +31313,7 @@
         "address": "8th Main Road Allalasandra,Yelahanka ,Bengaluru Karnataka - 560064",
         "city": "Bengaluru",
         "slug": "one8-sports-arena-yelahanka-new-town-allalasandra-bengaluru",
-        "rating": 4.3,
+        "rating": 4.4,
         "bookable": true,
         "minPrice": 800,
         "charts": [
