@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-05T08:44:03.249Z",
+  "updatedAt": "2026-12-06T08:29:54.279Z",
   "features": [
     {
       "type": "Feature",
@@ -2839,99 +2839,6 @@
         ]
       },
       "properties": {
-        "id": "7339d09a-aeb6-4b98-989e-6fdca17d7f61",
-        "name": "Tiger 5 Dairy Circle - Facility A (Elevator 29)",
-        "area": "Bannerghatta Road",
-        "address": "4/1, Bannerghatta Main Road, Bhavani Nagar, S.G. Palya, Bengaluru, Karnataka 560029",
-        "city": "Bengaluru",
-        "slug": "tiger-5-dairy-circle-facility-a-elevator-29-bannerghatta-road-bengaluru",
-        "rating": 3.9,
-        "bookable": true,
-        "minPrice": 1200,
-        "charts": [
-          {
-            "name": "Football 4 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1200
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1200
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Football 6 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1600
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 1600
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Football 7 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 2800
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 12:00 AM",
-                    "price": 2800
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "marker-color": "#e7953a"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.60344483320864,
-          12.932795170805665
-        ]
-      },
-      "properties": {
         "id": "2371080a-f009-401b-9f03-98b2d36914d7",
         "name": "Tiger 5 Dairy Circle - Facility B (Elevator 30/31)",
         "area": "Bannerghatta Road",
@@ -3022,6 +2929,99 @@
           }
         ],
         "marker-color": "#26a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60344483320864,
+          12.932795170805665
+        ]
+      },
+      "properties": {
+        "id": "7339d09a-aeb6-4b98-989e-6fdca17d7f61",
+        "name": "Tiger 5 Dairy Circle - Facility A (Elevator 29)",
+        "area": "Bannerghatta Road",
+        "address": "4/1, Bannerghatta Main Road, Bhavani Nagar, S.G. Palya, Bengaluru, Karnataka 560029",
+        "city": "Bengaluru",
+        "slug": "tiger-5-dairy-circle-facility-a-elevator-29-bannerghatta-road-bengaluru",
+        "rating": 3.9,
+        "bookable": true,
+        "minPrice": 1200,
+        "charts": [
+          {
+            "name": "Football 4 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1200
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 6 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 2800
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 12:00 AM",
+                    "price": 2800
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -17773,6 +17773,94 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.7333126240975,
+          13.008037690075476
+        ]
+      },
+      "properties": {
+        "id": "6c71c9af-1493-4240-9f2a-9856b6875f03",
+        "name": "Elite4S Krida Academy",
+        "area": "Sadaramangala",
+        "address": "3rd Cross Rd, Shakti Layout, Kodigehalli main road, Sadaramangala, Bengaluru, Karnataka - 560067",
+        "city": "Bengaluru",
+        "slug": "elite4s-krida-academy-sadaramangala-bengaluru",
+        "rating": 4.4,
+        "bookable": true,
+        "minPrice": 1000,
+        "charts": [
+          {
+            "name": "Football 8vs8 Outdoor Artificial Grass",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 1800
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 2200
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 2200
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 6vs6 Outdoor Artificial Grass",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 1000
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 1200
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.61661,
           13.041732
         ]
@@ -28400,7 +28488,7 @@
         "slug": "the-bigbox-turf-pattanagere-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 899,
+        "minPrice": 920,
         "charts": [
           {
             "name": "Football 5 a side",
@@ -28409,58 +28497,25 @@
                 "day": "Monday - Thursday",
                 "times": [
                   {
-                    "time": "04:00 AM - 07:00 AM",
-                    "price": 899
+                    "time": "04:00 AM - 05:00 PM",
+                    "price": 920
                   },
                   {
-                    "time": "07:00 AM - 10:00 AM",
-                    "price": 999
-                  },
-                  {
-                    "time": "10:00 AM - 04:00 PM",
-                    "price": 899
-                  },
-                  {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 1349
+                    "time": "05:00 PM - 12:00 AM",
+                    "price": 1035
                   }
                 ]
               },
               {
-                "day": "Friday",
-                "times": [
-                  {
-                    "time": "04:00 AM - 07:00 AM",
-                    "price": 899
-                  },
-                  {
-                    "time": "07:00 AM - 10:00 AM",
-                    "price": 999
-                  },
-                  {
-                    "time": "10:00 AM - 04:00 PM",
-                    "price": 899
-                  },
-                  {
-                    "time": "04:00 PM - 07:00 PM",
-                    "price": 1349
-                  },
-                  {
-                    "time": "07:00 PM - 12:00 AM",
-                    "price": 1449
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "04:00 AM - 04:00 PM",
-                    "price": 1249
+                    "price": 1035
                   },
                   {
                     "time": "04:00 PM - 12:00 AM",
-                    "price": 1449
+                    "price": 1150
                   }
                 ]
               },
@@ -28482,58 +28537,25 @@
                 "day": "Monday - Thursday",
                 "times": [
                   {
-                    "time": "04:00 AM - 07:00 AM",
-                    "price": 1549
+                    "time": "04:00 AM - 05:00 PM",
+                    "price": 1725
                   },
                   {
-                    "time": "07:00 AM - 10:00 AM",
-                    "price": 1799
-                  },
-                  {
-                    "time": "10:00 AM - 04:00 PM",
-                    "price": 1549
-                  },
-                  {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 2249
+                    "time": "05:00 PM - 12:00 AM",
+                    "price": 1955
                   }
                 ]
               },
               {
-                "day": "Friday",
-                "times": [
-                  {
-                    "time": "04:00 AM - 07:00 AM",
-                    "price": 1549
-                  },
-                  {
-                    "time": "07:00 AM - 10:00 AM",
-                    "price": 1799
-                  },
-                  {
-                    "time": "10:00 AM - 04:00 PM",
-                    "price": 1549
-                  },
-                  {
-                    "time": "04:00 PM - 07:00 PM",
-                    "price": 2249
-                  },
-                  {
-                    "time": "07:00 PM - 12:00 AM",
-                    "price": 2449
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "04:00 AM - 04:00 PM",
-                    "price": 2099
+                    "price": 1955
                   },
                   {
                     "time": "04:00 PM - 12:00 AM",
-                    "price": 2449
+                    "price": 2185
                   }
                 ]
               },
@@ -34351,7 +34373,7 @@
         "address": "QP92+38F, Chandapura - Anekal Road, Marsur, Naganaikanahalli, Karnataka - 562107",
         "city": "Bengaluru",
         "slug": "sportsarc-sports-arena-chandapura-bengaluru",
-        "rating": 4.4,
+        "rating": 4.3,
         "bookable": true,
         "minPrice": 800,
         "charts": [
@@ -34899,6 +34921,66 @@
                   {
                     "time": "08:00 PM - 11:00 PM",
                     "price": 1200
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.51841677116414,
+          13.07531701769659
+        ]
+      },
+      "properties": {
+        "id": "8b96d999-4e3c-48f6-bf40-f3b49ef4b241",
+        "name": "PSB Play - The Summit",
+        "area": "Abbigere",
+        "address": "Kereguddadahalli, Abbigere, Bengaluru, Karnataka 560090",
+        "city": "Bengaluru",
+        "slug": "psb-play-the-summit-abbigere-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1200,
+        "charts": [
+          {
+            "name": "Football",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 04:00 PM",
+                    "price": 1200
+                  },
+                  {
+                    "time": "06:00 PM - 11:00 PM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1400
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1400
                   }
                 ]
               }
