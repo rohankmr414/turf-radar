@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-06T08:29:54.279Z",
+  "updatedAt": "2026-12-07T09:21:17.617Z",
   "features": [
     {
       "type": "Feature",
@@ -10548,7 +10548,7 @@
         "address": "#18, Behind Euro School, Off Balagere Main Road, Devasthanagalu, Varthur, Karnataka",
         "city": "Bengaluru",
         "slug": "varthur-united-off-balagere-main-road-bengaluru",
-        "rating": 4.2,
+        "rating": 4.3,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -16875,7 +16875,7 @@
         "address": "Off Sangolli Rayanna Rd, K Channasandra, Bengaluru",
         "city": "Bengaluru",
         "slug": "ronaldo-football-club-kalkere-k-channasandra-bengaluru",
-        "rating": 3.6,
+        "rating": 3.4,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -35672,7 +35672,7 @@
         "address": "Sy .No. 38/2, Kengeri Hobli, Sulikere, Bengaluru, Karnataka - 560060",
         "city": "Bengaluru",
         "slug": "avin-international-school-kengeri-bengaluru",
-        "rating": 2.5,
+        "rating": 2.7,
         "bookable": true,
         "minPrice": 1700,
         "charts": [
