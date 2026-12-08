@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-07T09:21:17.617Z",
+  "updatedAt": "2026-12-08T11:35:11.929Z",
   "features": [
     {
       "type": "Feature",
@@ -16956,7 +16956,7 @@
                 "day": "Monday - Sunday",
                 "times": [
                   {
-                    "time": "12:00 AM - 12:00 AM",
+                    "time": "06:00 AM - 12:00 AM",
                     "price": 1000
                   }
                 ]
@@ -22912,7 +22912,20 @@
             "name": "Football 6 a side",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 07:30 AM",
+                    "price": 1199
+                  },
+                  {
+                    "time": "03:00 PM - 11:00 PM",
+                    "price": 1199
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
@@ -22935,7 +22948,20 @@
             "name": "Football 9 a side",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 07:30 AM",
+                    "price": 3599
+                  },
+                  {
+                    "time": "03:00 PM - 11:00 PM",
+                    "price": 3599
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
@@ -29632,13 +29658,30 @@
         "slug": "magnus-sports-arena-electronic-city-jigani-link-road-bengaluru",
         "rating": 4.8,
         "bookable": true,
-        "minPrice": 800,
+        "minPrice": 600,
         "charts": [
           {
             "name": "Football 5 a side",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 10:00 AM",
+                    "price": 800
+                  },
+                  {
+                    "time": "10:00 AM - 05:00 PM",
+                    "price": 600
+                  },
+                  {
+                    "time": "05:00 PM - 11:00 PM",
+                    "price": 800
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
@@ -33378,7 +33421,7 @@
         "slug": "s-cube-arena-pethanahalli-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 900,
+        "minPrice": 1200,
         "charts": [
           {
             "name": "Football 6  a side",
@@ -33388,23 +33431,23 @@
                 "times": [
                   {
                     "time": "05:00 AM - 08:00 AM",
-                    "price": 900
+                    "price": 1200
                   },
                   {
                     "time": "08:00 AM - 10:00 AM",
-                    "price": 900
+                    "price": 1200
                   },
                   {
                     "time": "10:00 AM - 04:00 PM",
-                    "price": 900
+                    "price": 1200
                   },
                   {
                     "time": "04:00 PM - 06:00 PM",
-                    "price": 900
+                    "price": 1200
                   },
                   {
                     "time": "06:00 PM - 11:00 PM",
-                    "price": 1000
+                    "price": 1200
                   }
                 ]
               },
@@ -33436,7 +33479,7 @@
             ]
           }
         ],
-        "marker-color": "#438df4"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -34005,7 +34048,7 @@
                 "day": "Monday - Friday",
                 "times": [
                   {
-                    "time": "06:00 AM - 11:00 PM",
+                    "time": "05:00 AM - 11:00 PM",
                     "price": 1400
                   }
                 ]
@@ -34014,7 +34057,7 @@
                 "day": "Saturday - Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 11:00 PM",
+                    "time": "05:00 AM - 11:00 PM",
                     "price": 1600
                   }
                 ]
@@ -34023,7 +34066,7 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "06:00 AM - 11:00 PM",
+                    "time": "05:00 AM - 11:00 PM",
                     "price": 1600
                   }
                 ]
@@ -37388,11 +37431,11 @@
       },
       "properties": {
         "id": "81dcc09d-a395-4371-b460-1696b725e51c",
-        "name": "Prabhu's Turf 24/7",
+        "name": "Prabhu's Turf 24x7",
         "area": "Hosur",
         "address": "Opp To Galaxy town, Bagalur Road, Hosur, Bengaluru, Karnataka - 635103",
         "city": "Bengaluru",
-        "slug": "prabhus-turf-24/7-hosur-bengaluru",
+        "slug": "prabhus-turf-24x7-hosur-bengaluru",
         "rating": 5,
         "bookable": true,
         "minPrice": 800,
