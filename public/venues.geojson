@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-08T11:35:11.929Z",
+  "updatedAt": "2026-12-09T12:16:46.058Z",
   "features": [
     {
       "type": "Feature",
@@ -2107,7 +2107,7 @@
         "address": "15, Orchids School Rd, Haralur, Eastwood Twp, Bengaluru, Karnataka 560102",
         "city": "Bengaluru",
         "slug": "sporthood-@-orchids-international-school-haralur-bengaluru",
-        "rating": 5,
+        "rating": 3.7,
         "bookable": true,
         "minPrice": 899,
         "charts": [
@@ -15898,6 +15898,38 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 1600
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 2100
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 2100
+                  }
+                ]
+              }
+            ]
           }
         ],
         "marker-color": "#438df4"
@@ -21436,7 +21468,7 @@
         "address": "KMS Complex, Belathur Main Road, Bengaluru - 560067",
         "city": "Bengaluru",
         "slug": "kms-sports-krishnarajapuram-bengaluru",
-        "rating": 3.8,
+        "rating": 4,
         "bookable": true,
         "minPrice": 750,
         "charts": [
