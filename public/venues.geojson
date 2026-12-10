@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-09T12:16:46.058Z",
+  "updatedAt": "2026-12-10T15:00:14.532Z",
   "features": [
     {
       "type": "Feature",
@@ -11431,7 +11431,7 @@
         "address": "Smash To Play, High School, Hobli, Behind Ramagondanahalli, Ramagondanahalli, Whitefield, Varthur, Bengaluru, Karnataka - 560067",
         "city": "Bengaluru",
         "slug": "smashtoplay-bangalore-whitefield-bengaluru",
-        "rating": 4.2,
+        "rating": 4.1,
         "bookable": true,
         "minPrice": 900,
         "charts": [
@@ -15865,7 +15865,7 @@
         "slug": "dream-play-arena-horamavu-bengaluru",
         "rating": 4.9,
         "bookable": true,
-        "minPrice": 800,
+        "minPrice": 1000,
         "charts": [
           {
             "name": "Football 5 a side",
@@ -15875,7 +15875,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 800
+                    "price": 1000
                   }
                 ]
               },
@@ -15884,7 +15884,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1100
+                    "price": 1200
                   }
                 ]
               },
@@ -15893,7 +15893,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1100
+                    "price": 1200
                   }
                 ]
               }
@@ -15932,7 +15932,7 @@
             ]
           }
         ],
-        "marker-color": "#438df4"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -20978,17 +20978,26 @@
         "slug": "la-sports-bileshivale-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1000,
+        "minPrice": 1100,
         "charts": [
           {
             "name": "Football 7 a side",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Friday",
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1000
+                    "price": 1100
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 1200
                   }
                 ]
               },
@@ -20997,7 +21006,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1000
+                    "price": 1200
                   }
                 ]
               }
@@ -23395,7 +23404,7 @@
                     "price": 1100
                   },
                   {
-                    "time": "09:00 AM - 05:00 PM",
+                    "time": "09:00 AM - 04:00 PM",
                     "price": 1100
                   },
                   {
@@ -23405,7 +23414,24 @@
                 ]
               },
               {
-                "day": "Saturday - Sunday",
+                "day": "Saturday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 07:00 AM",
+                    "price": 1300
+                  },
+                  {
+                    "time": "09:00 AM - 04:00 PM",
+                    "price": 1300
+                  },
+                  {
+                    "time": "08:00 PM - 11:00 PM",
+                    "price": 1300
+                  }
+                ]
+              },
+              {
+                "day": "Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 07:00 AM",
@@ -30720,7 +30746,7 @@
         "slug": "densparq-multi-sports-centre-bidarahalli-hobli-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1000,
+        "minPrice": 299,
         "charts": [
           {
             "name": "Football 7 a side",
@@ -30734,7 +30760,7 @@
                   },
                   {
                     "time": "10:00 AM - 04:00 PM",
-                    "price": 1000
+                    "price": 299
                   },
                   {
                     "time": "04:00 PM - 12:00 AM",
@@ -30786,7 +30812,7 @@
             ]
           }
         ],
-        "marker-color": "#e7953a"
+        "marker-color": "#438df4"
       }
     },
     {
