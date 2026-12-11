@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-10T15:00:14.532Z",
+  "updatedAt": "2026-12-11T16:01:49.195Z",
   "features": [
     {
       "type": "Feature",
@@ -1904,7 +1904,7 @@
         "address": "8th Cross, 20th Main road, BTM Layout 1st stage, Near Gangothri Circle, Bangalore - 560068",
         "city": "Bengaluru",
         "slug": "urban-vibes-gangothri-circle-bengaluru",
-        "rating": 2.3,
+        "rating": 2.4,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
@@ -4033,7 +4033,7 @@
         "address": "Silver County Rd, HSR Layout, Haralur, Bengaluru, Karnataka - 560102",
         "city": "Bengaluru",
         "slug": "proplay-elclubblr-hsr-hsr-layout-bengaluru",
-        "rating": 3.7,
+        "rating": 3.4,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -19899,7 +19899,7 @@
         "address": "#10/5, Kembathalli Road, Opp Bayalu Anjaneya Temple, Gottigere",
         "city": "Bengaluru",
         "slug": "tenzee-gottigere-previously-fiton-gottigere-bengaluru",
-        "rating": 3,
+        "rating": 2.1,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
@@ -23832,7 +23832,7 @@
         "address": "Sy No. 30/28, Behind Balaji Pharma, Opps: Smondo 2.0 , Thirupalya Road, Neotown, Electronic City Phase-1, Bengaluru, Karnataka 560100",
         "city": "Bengaluru",
         "slug": "3s-sports-arena-electronic-city-phase-bengaluru",
-        "rating": 3.7,
+        "rating": 3.6,
         "bookable": true,
         "minPrice": 600,
         "charts": [
@@ -35218,7 +35218,7 @@
         "address": "142/2, near Maramma Temple, Vaderahalli, Vidyaranyapura, Bengaluru, Karnataka - 560097",
         "city": "Bengaluru",
         "slug": "sportify-sports-academy-vidyaranyapura-bengaluru",
-        "rating": 4.4,
+        "rating": 4.5,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
