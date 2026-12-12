@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-11T16:01:49.195Z",
+  "updatedAt": "2026-12-12T15:18:29.124Z",
   "features": [
     {
       "type": "Feature",
@@ -1505,7 +1505,7 @@
         "address": "Parcel 5, Sports Zone, Embassy Tech Village Rd, Devarabisanahalli, Bellandur, Bengaluru, Karnataka - 560103",
         "city": "Bengaluru",
         "slug": "hoops-genesis-bellandur-bengaluru",
-        "rating": 3.7,
+        "rating": 3.6,
         "bookable": true,
         "minPrice": 1800,
         "charts": [
@@ -1904,7 +1904,7 @@
         "address": "8th Cross, 20th Main road, BTM Layout 1st stage, Near Gangothri Circle, Bangalore - 560068",
         "city": "Bengaluru",
         "slug": "urban-vibes-gangothri-circle-bengaluru",
-        "rating": 2.4,
+        "rating": 2.5,
         "bookable": true,
         "minPrice": 1200,
         "charts": [
@@ -6451,7 +6451,7 @@
         "address": "61, 8th Main, 9th Cross, J P Nagar 3rd Phase, Near Divakar Nursing Home, Bengaluru, Karnataka - 560078",
         "city": "Bengaluru",
         "slug": "kickersklub-sports-association-jp-nagar-bengaluru",
-        "rating": 2.6,
+        "rating": 2.5,
         "bookable": true,
         "minPrice": 1300,
         "charts": [
@@ -10543,11 +10543,11 @@
       },
       "properties": {
         "id": "43ddb770-96d9-4f11-b2dd-8a44c3eec196",
-        "name": "Varthur United",
+        "name": "Yeshas Sports Arena - Varthur United",
         "area": "Off Balagere Main Road",
         "address": "#18, Behind Euro School, Off Balagere Main Road, Devasthanagalu, Varthur, Karnataka",
         "city": "Bengaluru",
-        "slug": "varthur-united-off-balagere-main-road-bengaluru",
+        "slug": "yeshas-sports-arena-varthur-united-off-balagere-main-road-bengaluru",
         "rating": 4.3,
         "bookable": true,
         "minPrice": 1000,
@@ -17092,7 +17092,7 @@
         "address": "Chamundi Nagar, Hebbal, Bengaluru, Karnataka - 560032",
         "city": "Bengaluru",
         "slug": "subhash-school-turf-hebbal-bengaluru",
-        "rating": 2.4,
+        "rating": 2.6,
         "bookable": true,
         "minPrice": 800,
         "charts": [
@@ -25068,6 +25068,74 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.52084948679003,
+          12.930499551437382
+        ]
+      },
+      "properties": {
+        "id": "aabe19ff-249b-437b-961f-40ce9c41df18",
+        "name": "Sky Sports Arena",
+        "area": "Rajarajeshwari nagar",
+        "address": "38, H V halli Raja Rajeshwari Nagar, Adjacent to Prestige Bagamane Temple Bells apartment, Bengaluru - 560098",
+        "city": "Bengaluru",
+        "slug": "sky-sports-arena-rajarajeshwari-nagar-bengaluru",
+        "rating": 4.5,
+        "bookable": true,
+        "minPrice": 1000,
+        "charts": [
+          {
+            "name": "Football",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1000
+                  },
+                  {
+                    "time": "06:00 PM - 11:00 PM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1200
+                  },
+                  {
+                    "time": "06:00 PM - 11:00 PM",
+                    "price": 1400
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1200
+                  },
+                  {
+                    "time": "06:00 PM - 11:00 PM",
+                    "price": 1400
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.7627334062608,
           13.01037564887384
         ]
@@ -27183,7 +27251,7 @@
         "address": "Balaji Layout, Chokkanahalli, RK Hegde Nagar, Bengaluru, Karnataka - 560064",
         "city": "Bengaluru",
         "slug": "prism-arena-rk-hegde-nagar-bengaluru",
-        "rating": 4.9,
+        "rating": 4.4,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -27469,6 +27537,29 @@
           }
         ],
         "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7166309301066,
+          13.067135773996158
+        ]
+      },
+      "properties": {
+        "id": "48de9e2c-f047-48ef-854f-c65fb80dd215",
+        "name": "Falcon's Dugout Arena",
+        "area": "Bidarahalli",
+        "address": "Near Good Shepherd School Baiyappanahalli Village, Near Kada Agrahara Main Road, Bidarahalli, Bengaluru, Karnataka - 560049",
+        "city": "Bengaluru",
+        "slug": "falcons-dugout-arena-bidarahalli-bengaluru",
+        "rating": 0,
+        "bookable": false,
+        "minPrice": null,
+        "charts": [],
+        "marker-color": "#8290a3"
       }
     },
     {
