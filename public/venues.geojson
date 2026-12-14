@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-13T14:05:20.764Z",
+  "updatedAt": "2026-12-14T15:12:00.280Z",
   "features": [
     {
       "type": "Feature",
@@ -5138,6 +5138,74 @@
                   {
                     "time": "04:30 PM - 10:00 PM",
                     "price": 1200
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.71056275767171,
+          12.947467601759719
+        ]
+      },
+      "properties": {
+        "id": "b16a1fe5-1439-40c0-a4d6-4e50d43250d2",
+        "name": "Gazon Sports Arena",
+        "area": "Marathahalli",
+        "address": "3rd Cross, Sri Lakshmi Narayana Swamy Temple Main Road, Munnekolala, Post, Marathahalli, Bengaluru, Karnataka - 560037",
+        "city": "Bengaluru",
+        "slug": "gazon-sports-arena-marathahalli-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1400,
+        "charts": [
+          {
+            "name": "Football 6 a side",
+            "days": [
+              {
+                "day": "Monday - Thursday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 06:00 PM",
+                    "price": 1400
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              },
+              {
+                "day": "Friday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 06:00 PM",
+                    "price": 1600
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1900
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 06:00 PM",
+                    "price": 1600
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1900
                   }
                 ]
               }
@@ -24627,7 +24695,7 @@
         "address": "opposite Bharath Petrol Bunk, ITPL - Chikkathirupathi Main Road, Channasandra, Whitefield, Bengaluru - 560067",
         "city": "Bengaluru",
         "slug": "sportonix-sports-arena-whitefield-bengaluru",
-        "rating": 4.4,
+        "rating": 4.5,
         "bookable": true,
         "minPrice": 700,
         "charts": [
@@ -27026,66 +27094,37 @@
         "slug": "all-stars-sports-arena-jakkur-bengaluru",
         "rating": 4.5,
         "bookable": true,
-        "minPrice": 999,
+        "minPrice": 1100,
         "charts": [
           {
             "name": "Football 5 a side",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Sunday",
                 "times": [
                   {
                     "time": "05:30 AM - 07:30 AM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "07:30 AM - 09:30 AM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "09:30 AM - 01:30 PM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "02:00 PM - 03:00 PM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "03:00 PM - 06:00 PM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "06:00 PM - 10:00 PM",
-                    "price": 999
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
-                "times": [
-                  {
-                    "time": "05:30 AM - 07:30 AM",
-                    "price": 999
-                  },
-                  {
-                    "time": "07:30 AM - 09:30 AM",
-                    "price": 999
-                  },
-                  {
-                    "time": "09:30 AM - 01:30 PM",
-                    "price": 999
-                  },
-                  {
-                    "time": "02:00 PM - 04:00 PM",
-                    "price": 999
-                  },
-                  {
-                    "time": "04:00 PM - 06:00 PM",
-                    "price": 999
-                  },
-                  {
-                    "time": "06:00 PM - 10:00 PM",
-                    "price": 999
+                    "price": 1100
                   }
                 ]
               },
@@ -27094,34 +27133,34 @@
                 "times": [
                   {
                     "time": "05:30 AM - 07:30 AM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "07:30 AM - 09:30 AM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
                     "time": "09:30 AM - 01:30 PM",
-                    "price": 999
+                    "price": 1100
                   },
                   {
-                    "time": "02:00 PM - 04:00 PM",
-                    "price": 999
+                    "time": "02:00 PM - 03:00 PM",
+                    "price": 1100
                   },
                   {
-                    "time": "04:00 PM - 06:00 PM",
-                    "price": 999
+                    "time": "03:00 PM - 06:00 PM",
+                    "price": 1100
                   },
                   {
                     "time": "06:00 PM - 10:00 PM",
-                    "price": 999
+                    "price": 1100
                   }
                 ]
               }
             ]
           }
         ],
-        "marker-color": "#438df4"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -29979,6 +30018,61 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.77562544748459,
+          13.028568180992801
+        ]
+      },
+      "properties": {
+        "id": "151768bc-3a35-4662-8de6-0c3b9db4753f",
+        "name": "Master Class Cricket Academy",
+        "area": "Kannamangala",
+        "address": "Whitefield, Kannamangala, Bengaluru, Kannamangala, Karnataka - 560115",
+        "city": "Bengaluru",
+        "slug": "master-class-cricket-academy-kannamangala-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 800,
+        "charts": [
+          {
+            "name": "Football Mini",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 05:00 PM",
+                    "price": 800
+                  },
+                  {
+                    "time": "05:00 PM - 10:00 PM",
+                    "price": 950
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 05:00 PM",
+                    "price": 800
+                  },
+                  {
+                    "time": "05:00 PM - 10:00 PM",
+                    "price": 950
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#438df4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.63209684420879,
           13.090906372897551
         ]
@@ -32044,8 +32138,31 @@
         "slug": "super-park-sports-jakkur-bengaluru",
         "rating": 3.4,
         "bookable": true,
-        "minPrice": 2100,
+        "minPrice": 1100,
         "charts": [
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 1100
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 1100
+                  }
+                ]
+              }
+            ]
+          },
           {
             "name": "Football 7 a side",
             "days": [
@@ -32093,7 +32210,7 @@
             ]
           }
         ],
-        "marker-color": "#26a879"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -38170,61 +38287,6 @@
           }
         ],
         "marker-color": "#e7953a"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.76717088749888,
-          13.187535002710538
-        ]
-      },
-      "properties": {
-        "id": "151768bc-3a35-4662-8de6-0c3b9db4753f",
-        "name": "Master Class Cricket Academy",
-        "area": "Kannamangala",
-        "address": "Whitefield, Kannamangala, Bengaluru, Kannamangala, Karnataka - 560115",
-        "city": "Bengaluru",
-        "slug": "master-class-cricket-academy-kannamangala-bengaluru",
-        "rating": 5,
-        "bookable": true,
-        "minPrice": 800,
-        "charts": [
-          {
-            "name": "Football Mini",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 05:00 PM",
-                    "price": 800
-                  },
-                  {
-                    "time": "05:00 PM - 10:00 PM",
-                    "price": 950
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "06:00 AM - 05:00 PM",
-                    "price": 800
-                  },
-                  {
-                    "time": "05:00 PM - 10:00 PM",
-                    "price": 950
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "marker-color": "#438df4"
       }
     },
     {
