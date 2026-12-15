@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-14T15:12:00.280Z",
+  "updatedAt": "2026-12-15T19:59:13.871Z",
   "features": [
     {
       "type": "Feature",
@@ -12890,7 +12890,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 12:00 PM",
-                    "price": 1200
+                    "price": 1000
                   },
                   {
                     "time": "12:00 PM - 03:00 PM",
@@ -12898,7 +12898,7 @@
                   },
                   {
                     "time": "03:00 PM - 11:00 PM",
-                    "price": 1200
+                    "price": 1000
                   }
                 ]
               },
@@ -15760,7 +15760,7 @@
         "address": "546/1 Ramanna Circle, K Muniswamappa Road, Sai Enclave, Kalkere Extension, Bengaluru - 560043",
         "city": "Bengaluru",
         "slug": "royal-turf-arena-kalkere-extension-bengaluru",
-        "rating": 3.8,
+        "rating": 4,
         "bookable": true,
         "minPrice": 600,
         "charts": [
@@ -32138,7 +32138,7 @@
         "slug": "super-park-sports-jakkur-bengaluru",
         "rating": 3.4,
         "bookable": true,
-        "minPrice": 1100,
+        "minPrice": 1000,
         "charts": [
           {
             "name": "Football 5 a side",
@@ -32148,7 +32148,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1100
+                    "price": 1000
                   }
                 ]
               },
