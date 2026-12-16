@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-15T19:59:13.871Z",
+  "updatedAt": "2026-12-16T12:03:11.175Z",
   "features": [
     {
       "type": "Feature",
@@ -7210,6 +7210,76 @@
                   {
                     "time": "10:00 AM - 10:00 PM",
                     "price": 1500
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#26a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.70210427789921,
+          12.901785073021994
+        ]
+      },
+      "properties": {
+        "id": "4db73f9d-4d39-4572-8ec9-5fa6c5e24df7",
+        "name": "UVR Sports Arena",
+        "area": "Carmelaram",
+        "address": "Carmelaram, Chikkakannalli, Bengaluru, Chikkakannalli, Karnataka 560035",
+        "city": "Bengaluru",
+        "slug": "uvr-sports-arena-carmelaram-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1550,
+        "charts": [
+          {
+            "name": "Football 8 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 2750
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 2750
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 1550
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 1550
                   }
                 ]
               }
@@ -35198,6 +35268,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.51969175889643,
+          13.074585293662027
+        ]
+      },
+      "properties": {
+        "id": "8b96d999-4e3c-48f6-bf40-f3b49ef4b241",
+        "name": "PSB Play - The Summit",
+        "area": "Abbigere",
+        "address": "Kereguddadahalli, Abbigere, Bengaluru, Karnataka 560090",
+        "city": "Bengaluru",
+        "slug": "psb-play-the-summit-abbigere-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1200,
+        "charts": [
+          {
+            "name": "Football",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 04:00 PM",
+                    "price": 1200
+                  },
+                  {
+                    "time": "06:00 PM - 11:00 PM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1400
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1400
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.56927558465662,
           13.108742985230576
         ]
@@ -35247,66 +35377,6 @@
                   {
                     "time": "08:00 PM - 11:00 PM",
                     "price": 1200
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "marker-color": "#e7953a"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          77.51841677116414,
-          13.07531701769659
-        ]
-      },
-      "properties": {
-        "id": "8b96d999-4e3c-48f6-bf40-f3b49ef4b241",
-        "name": "PSB Play - The Summit",
-        "area": "Abbigere",
-        "address": "Kereguddadahalli, Abbigere, Bengaluru, Karnataka 560090",
-        "city": "Bengaluru",
-        "slug": "psb-play-the-summit-abbigere-bengaluru",
-        "rating": 5,
-        "bookable": true,
-        "minPrice": 1200,
-        "charts": [
-          {
-            "name": "Football",
-            "days": [
-              {
-                "day": "Monday - Friday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 04:00 PM",
-                    "price": 1200
-                  },
-                  {
-                    "time": "06:00 PM - 11:00 PM",
-                    "price": 1200
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 11:00 PM",
-                    "price": 1400
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "05:00 AM - 11:00 PM",
-                    "price": 1400
                   }
                 ]
               }
