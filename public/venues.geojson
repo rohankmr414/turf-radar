@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-16T12:03:11.175Z",
+  "updatedAt": "2026-12-17T06:51:21.228Z",
   "features": [
     {
       "type": "Feature",
@@ -23927,7 +23927,7 @@
         "address": "Hennur Bagalur Road, No. 75/2, Doddagubbi Main Road, Bengaluru, Karnataka - 560077",
         "city": "Bengaluru",
         "slug": "gamelink-byrathi-ekya-school-bengaluru",
-        "rating": 4,
+        "rating": 4.2,
         "bookable": true,
         "minPrice": 900,
         "charts": [
@@ -25164,7 +25164,7 @@
         "slug": "trex-sports-arena-anekal-bengaluru",
         "rating": 4,
         "bookable": true,
-        "minPrice": 1249,
+        "minPrice": 1299,
         "charts": [
           {
             "name": "Football 7 a side",
@@ -25174,15 +25174,15 @@
                 "times": [
                   {
                     "time": "12:00 AM - 06:00 AM",
-                    "price": 1499
+                    "price": 1399
                   },
                   {
                     "time": "06:00 AM - 05:00 PM",
-                    "price": 1249
+                    "price": 1299
                   },
                   {
                     "time": "05:00 PM - 12:00 AM",
-                    "price": 1499
+                    "price": 13490
                   }
                 ]
               },
@@ -25195,11 +25195,11 @@
                   },
                   {
                     "time": "06:00 AM - 05:00 PM",
-                    "price": 1349
+                    "price": 1399
                   },
                   {
                     "time": "05:00 PM - 12:00 AM",
-                    "price": 1499
+                    "price": 1449
                   }
                 ]
               },
