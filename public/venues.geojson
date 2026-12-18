@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-17T06:51:21.228Z",
+  "updatedAt": "2026-12-18T06:09:06.143Z",
   "features": [
     {
       "type": "Feature",
@@ -5793,6 +5793,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.63476499232368,
+          12.885256583408287
+        ]
+      },
+      "properties": {
+        "id": "ac76ca51-6648-4e30-b6b2-d4a929422dee",
+        "name": "The Royal Pitch",
+        "area": "Begur",
+        "address": "Munashwaran Layout 1st Cross, Post, Begur, Bengaluru, Karnataka 560068",
+        "city": "Bengaluru",
+        "slug": "the-royal-pitch-begur-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1500,
+        "charts": [
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "05:30 AM - 11:30 PM",
+                    "price": 1500
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:30 AM - 11:30 PM",
+                    "price": 1500
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#26a879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.71311304232846,
           12.944271867859548
         ]
@@ -6923,7 +6970,7 @@
         "address": "XMRV+RHJ, Maheswari Nagar, Mahadevapura, Bengaluru, Karnataka - 560048",
         "city": "Bengaluru",
         "slug": "phoenix-sports-arena-mahadevapura-off-itpl-main-road-bengaluru",
-        "rating": 4.9,
+        "rating": 4.8,
         "bookable": true,
         "minPrice": 1099,
         "charts": [
@@ -19624,7 +19671,7 @@
         "address": "16/17, Dattatreya Nagar, Banashankari 3rd Stage, Hosakerehalli, Bengaluru, Karnataka - 560085",
         "city": "Bengaluru",
         "slug": "sprintplay-sports-arena-hosakerehalli-bengaluru",
-        "rating": 4.5,
+        "rating": 4.6,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -27670,29 +27717,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.7166309301066,
-          13.067135773996158
-        ]
-      },
-      "properties": {
-        "id": "48de9e2c-f047-48ef-854f-c65fb80dd215",
-        "name": "Falcon's Dugout Arena",
-        "area": "Bidarahalli",
-        "address": "Near Good Shepherd School Baiyappanahalli Village, Near Kada Agrahara Main Road, Bidarahalli, Bengaluru, Karnataka - 560049",
-        "city": "Bengaluru",
-        "slug": "falcons-dugout-arena-bidarahalli-bengaluru",
-        "rating": 0,
-        "bookable": false,
-        "minPrice": null,
-        "charts": [],
-        "marker-color": "#8290a3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           77.76378994232856,
           12.857498629053508
         ]
@@ -32670,6 +32694,61 @@
           }
         ],
         "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.63897181349245,
+          13.106894788112273
+        ]
+      },
+      "properties": {
+        "id": "2f3d7ca2-29f1-42f9-b570-fb4cff86b32c",
+        "name": "Octane Sports Arena",
+        "area": "Mittaganahalli",
+        "address": "Near Kingston Springs, Bellahalli, Bengaluru, Mittaganahalli, Karnataka - 562149",
+        "city": "Bengaluru",
+        "slug": "octane-sports-arena-mittaganahalli-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 699,
+        "charts": [
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 699
+                  },
+                  {
+                    "time": "06:00 PM - 10:00 PM",
+                    "price": 799
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 699
+                  },
+                  {
+                    "time": "06:00 PM - 10:00 PM",
+                    "price": 799
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#438df4"
       }
     },
     {
