@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-18T06:09:06.143Z",
+  "updatedAt": "2026-12-19T05:54:28.913Z",
   "features": [
     {
       "type": "Feature",
@@ -2769,7 +2769,7 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "06:00 AM - 11:00 PM",
+                    "time": "12:00 AM - 12:00 AM",
                     "price": 1500
                   }
                 ]
@@ -27717,6 +27717,62 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.7166309301066,
+          13.067135773996158
+        ]
+      },
+      "properties": {
+        "id": "48de9e2c-f047-48ef-854f-c65fb80dd215",
+        "name": "Falcon's Dugout Arena",
+        "area": "Bidarahalli",
+        "address": "Near Good Shepherd School Baiyappanahalli Village, Near Kada Agrahara Main Road, Bidarahalli, Bengaluru, Karnataka - 560049",
+        "city": "Bengaluru",
+        "slug": "falcons-dugout-arena-bidarahalli-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1100,
+        "charts": [
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Thursday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1100
+                  }
+                ]
+              },
+              {
+                "day": "Friday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1300
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1300
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.76378994232856,
           12.857498629053508
         ]
@@ -34015,6 +34071,62 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.523407,
+          13.065986
+        ]
+      },
+      "properties": {
+        "id": "53c0589a-ff64-4caf-af86-16bc30d93087",
+        "name": "OG Arena",
+        "area": "Jalahalli",
+        "address": "#70/1 shiva nilaya Ragavendra layout Kammagondanahalli Jalahalli West bengaluru 560015",
+        "city": "Bengaluru",
+        "slug": "og-arena-jalahalli-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 1000,
+        "charts": [
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1000
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1200
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 11:00 PM",
+                    "price": 1200
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.62482200643386,
           13.116363900057706
         ]
@@ -36569,7 +36681,7 @@
         "address": "Ramohalli Cross Behind Brigade Ponarama Bangalore -560074",
         "city": "Bengaluru",
         "slug": "zone-eleven-ramohalli-cross-bengaluru",
-        "rating": 4.2,
+        "rating": 4.3,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -38436,6 +38548,92 @@
           }
         ],
         "marker-color": "#e7953a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4199538507051,
+          13.089427751218313
+        ]
+      },
+      "properties": {
+        "id": "2b28168a-b823-4923-bcaf-244864ea93fa",
+        "name": "MatchDay Sports Academy",
+        "area": "Nagarur",
+        "address": "Sy no 139, behind texport overseas IV, Nagarur colony, Nagarur, Nelamangala Town, Karnataka 562123",
+        "city": "Bengaluru",
+        "slug": "matchday-sports-academy-nagarur-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 900,
+        "charts": [
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 01:00 AM",
+                    "price": 900
+                  },
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 900
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 01:00 AM",
+                    "price": 900
+                  },
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 900
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 01:00 AM",
+                    "price": 1600
+                  },
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 01:00 AM",
+                    "price": 1600
+                  },
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 1600
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#438df4"
       }
     },
     {
