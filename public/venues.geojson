@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-19T05:54:28.913Z",
+  "updatedAt": "2026-12-20T05:51:53.689Z",
   "features": [
     {
       "type": "Feature",
@@ -1982,42 +1982,17 @@
         "slug": "bb-kalavedi-turf-pickleball-sports-centre-bhoganhalli-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 2200,
+        "minPrice": 1400,
         "charts": [
           {
             "name": "Football Full",
             "days": [
               {
-                "day": "Monday - Friday",
+                "day": "Monday - Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 09:00 AM",
-                    "price": 3200
-                  },
-                  {
-                    "time": "09:00 AM - 04:00 PM",
-                    "price": 2200
-                  },
-                  {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 3200
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 11:00 AM",
-                    "price": 3200
-                  },
-                  {
-                    "time": "11:00 AM - 04:00 PM",
-                    "price": 2200
-                  },
-                  {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 3200
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 2800
                   }
                 ]
               },
@@ -2025,23 +2000,38 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "06:00 AM - 11:00 AM",
-                    "price": 3200
-                  },
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 2800
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 5 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
                   {
-                    "time": "11:00 AM - 04:00 PM",
-                    "price": 2200
-                  },
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1400
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
                   {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 3200
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1400
                   }
                 ]
               }
             ]
           }
         ],
-        "marker-color": "#26a879"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -5165,7 +5155,7 @@
         "slug": "gazon-sports-arena-marathahalli-bengaluru",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1400,
+        "minPrice": 1300,
         "charts": [
           {
             "name": "Football 6 a side",
@@ -5175,11 +5165,11 @@
                 "times": [
                   {
                     "time": "05:00 AM - 06:00 PM",
-                    "price": 1400
+                    "price": 1300
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 1600
+                    "price": 1500
                   }
                 ]
               },
@@ -5188,11 +5178,11 @@
                 "times": [
                   {
                     "time": "05:00 AM - 06:00 PM",
-                    "price": 1600
+                    "price": 1500
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 1900
+                    "price": 1800
                   }
                 ]
               },
@@ -13778,7 +13768,7 @@
                     "price": 649
                   },
                   {
-                    "time": "12:00 PM - 10:00 PM",
+                    "time": "12:00 PM - 11:00 PM",
                     "price": 849
                   }
                 ]
@@ -13787,7 +13777,7 @@
                 "day": "Saturday - Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 10:00 PM",
+                    "time": "06:00 AM - 11:00 PM",
                     "price": 999
                   }
                 ]
@@ -13796,7 +13786,7 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "06:00 AM - 10:00 PM",
+                    "time": "06:00 AM - 11:00 PM",
                     "price": 1100
                   }
                 ]
@@ -23602,49 +23592,16 @@
                 "day": "Monday - Friday",
                 "times": [
                   {
-                    "time": "06:00 AM - 07:00 AM",
-                    "price": 1100
-                  },
-                  {
-                    "time": "09:00 AM - 04:00 PM",
-                    "price": 1100
-                  },
-                  {
-                    "time": "08:00 PM - 11:00 PM",
+                    "time": "06:00 AM - 11:00 PM",
                     "price": 1100
                   }
                 ]
               },
               {
-                "day": "Saturday",
+                "day": "Saturday - Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 07:00 AM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "09:00 AM - 04:00 PM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "08:00 PM - 11:00 PM",
-                    "price": 1300
-                  }
-                ]
-              },
-              {
-                "day": "Sunday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 07:00 AM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "09:00 AM - 05:00 PM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "08:00 PM - 11:00 PM",
+                    "time": "06:00 AM - 11:00 PM",
                     "price": 1300
                   }
                 ]
@@ -23653,15 +23610,7 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "06:00 AM - 07:00 AM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "09:00 AM - 05:00 PM",
-                    "price": 1300
-                  },
-                  {
-                    "time": "08:00 PM - 11:00 PM",
+                    "time": "06:00 AM - 11:00 PM",
                     "price": 1300
                   }
                 ]
