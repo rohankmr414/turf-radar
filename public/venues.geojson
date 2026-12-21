@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-20T05:51:53.689Z",
+  "updatedAt": "2026-12-21T06:46:42.324Z",
   "features": [
     {
       "type": "Feature",
@@ -698,7 +698,7 @@
         "address": "Next to Holycross School, LIC Colony, HAL 3rd Stage, Puttappa layout, Jeevan Bima Nagar, Bengaluru, Karnataka 560075",
         "city": "Bengaluru",
         "slug": "matchbox-jeevan-bima-nagar-bengaluru",
-        "rating": 3.8,
+        "rating": 3.2,
         "bookable": true,
         "minPrice": 1000,
         "charts": [
@@ -2835,7 +2835,7 @@
         "address": "4/1, Bannerghatta Main Road, Bhavani Nagar, S.G. Palya, Bengaluru, Karnataka 560029",
         "city": "Bengaluru",
         "slug": "tiger-5-dairy-circle-facility-b-elevator-33-bannerghatta-road-bengaluru",
-        "rating": 4.1,
+        "rating": 4.2,
         "bookable": true,
         "minPrice": 1600,
         "charts": [
@@ -5158,7 +5158,7 @@
         "minPrice": 1300,
         "charts": [
           {
-            "name": "Football 6 a side",
+            "name": "Football 7 a side",
             "days": [
               {
                 "day": "Monday - Thursday",
