@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-24T06:59:50.291Z",
+  "updatedAt": "2026-12-25T07:20:03.454Z",
   "features": [
     {
       "type": "Feature",
@@ -9858,7 +9858,7 @@
                   },
                   {
                     "time": "06:00 PM - 10:00 PM",
-                    "price": 1500
+                    "price": 1400
                   }
                 ]
               }
@@ -9910,7 +9910,7 @@
                   },
                   {
                     "time": "06:00 PM - 10:00 PM",
-                    "price": 1500
+                    "price": 1400
                   }
                 ]
               }
@@ -16983,6 +16983,38 @@
         "bookable": true,
         "minPrice": 800,
         "charts": [
+          {
+            "name": "Football 5 a side \n(Applicable: 25th Dec - 1st Jan)",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 10:00 PM",
+                    "price": 800
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 10:00 PM",
+                    "price": 1000
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 10:00 PM",
+                    "price": 1000
+                  }
+                ]
+              }
+            ]
+          },
           {
             "name": "Football 5 a side",
             "days": [
@@ -38834,8 +38866,47 @@
         "slug": "goal-googly-turf-punugandoddi-hosur",
         "rating": 5,
         "bookable": true,
-        "minPrice": 1200,
+        "minPrice": 549,
         "charts": [
+          {
+            "name": "Football 6 a side \n(Applicable: 25th Dec - 31st Dec)",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 749
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 549
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 749
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 749
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 549
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 749
+                  }
+                ]
+              }
+            ]
+          },
           {
             "name": "Football 6 a side",
             "days": [
@@ -38868,7 +38939,7 @@
             ]
           }
         ],
-        "marker-color": "#e7953a"
+        "marker-color": "#438df4"
       }
     },
     {
