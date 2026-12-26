@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-25T07:20:03.454Z",
+  "updatedAt": "2026-12-26T07:01:01.753Z",
   "features": [
     {
       "type": "Feature",
@@ -2808,7 +2808,11 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "12:00 AM - 12:00 AM",
+                    "time": "12:00 AM - 04:00 PM",
+                    "price": 2000
+                  },
+                  {
+                    "time": "04:00 PM - 12:00 AM",
                     "price": 2500
                   }
                 ]
@@ -34394,6 +34398,125 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          77.47955539581133,
+          13.004263371408554
+        ]
+      },
+      "properties": {
+        "id": "a267ba21-b57b-4fa1-beb3-2446dd45aec9",
+        "name": "Agira 360 Sportszone",
+        "area": "Lingadeeranahalli",
+        "address": "D Group, Andrahalli Main Road, 1st Main Road, 2nd Stage, Natakada Channappa Layout, Lingadheeranahalli Halli, Bengaluru, Karnataka - 560091",
+        "city": "Bengaluru",
+        "slug": "agira-36-sportszone-lingadeeranahalli-bengaluru",
+        "rating": 5,
+        "bookable": true,
+        "minPrice": 850,
+        "charts": [
+          {
+            "name": "Football 7 a side \n(Applicable: 24th Dec - 21st Jan)",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 1050
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 850
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1050
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 1150
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1050
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1150
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 1250
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1000
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1250
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 1350
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1250
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1350
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 1350
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 1250
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 1350
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "marker-color": "#438df4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           77.47242700761768,
           12.905749283485545
         ]
@@ -38866,13 +38989,13 @@
         "slug": "goal-googly-turf-punugandoddi-hosur",
         "rating": 5,
         "bookable": true,
-        "minPrice": 549,
+        "minPrice": 600,
         "charts": [
           {
             "name": "Football 6 a side \n(Applicable: 25th Dec - 31st Dec)",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Friday",
                 "times": [
                   {
                     "time": "12:00 AM - 06:00 AM",
@@ -38880,7 +39003,7 @@
                   },
                   {
                     "time": "06:00 AM - 06:00 PM",
-                    "price": 549
+                    "price": 600
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
@@ -38889,19 +39012,36 @@
                 ]
               },
               {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 06:00 AM",
+                    "price": 850
+                  },
+                  {
+                    "time": "06:00 AM - 06:00 PM",
+                    "price": 600
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 850
+                  }
+                ]
+              },
+              {
                 "day": "Holiday(s)",
                 "times": [
                   {
                     "time": "12:00 AM - 06:00 AM",
-                    "price": 749
+                    "price": 850
                   },
                   {
                     "time": "06:00 AM - 06:00 PM",
-                    "price": 549
+                    "price": 600
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 749
+                    "price": 850
                   }
                 ]
               }
