@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-26T07:01:01.753Z",
+  "updatedAt": "2026-12-27T06:49:13.863Z",
   "features": [
     {
       "type": "Feature",
@@ -2799,7 +2799,15 @@
                 "day": "Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 11:00 PM",
+                    "time": "06:00 AM - 09:00 AM",
+                    "price": 2500
+                  },
+                  {
+                    "time": "09:00 AM - 04:00 PM",
+                    "price": 2000
+                  },
+                  {
+                    "time": "04:00 PM - 11:00 PM",
                     "price": 2500
                   }
                 ]
@@ -12190,7 +12198,7 @@
         "address": "HNRKR Complex, Behind New Naidu Hotel, Ayyappa Nagar, Bangalore - 36",
         "city": "Bengaluru",
         "slug": "leo-pride-academy-of-cricket-excellence-krishnarajapuram-bengaluru",
-        "rating": 4.8,
+        "rating": 4.9,
         "bookable": true,
         "minPrice": 1400,
         "charts": [
@@ -16948,6 +16956,50 @@
                 "times": [
                   {
                     "time": "05:00 AM - 12:00 AM",
+                    "price": 1000
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "05:00 AM - 12:00 AM",
+                    "price": 1000
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 6 a side \n(Applicable: 3rd Jan - 31st Dec)",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "05:00 AM - 05:00 PM",
+                    "price": 500
+                  },
+                  {
+                    "time": "05:00 PM - 12:00 AM",
+                    "price": 800
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 08:00 AM",
+                    "price": 900
+                  },
+                  {
+                    "time": "10:00 AM - 04:00 PM",
+                    "price": 900
+                  },
+                  {
+                    "time": "05:00 PM - 12:00 AM",
                     "price": 1000
                   }
                 ]
@@ -32476,6 +32528,29 @@
         "minPrice": 1000,
         "charts": [
           {
+            "name": "Football 6 a side \n(Applicable: 26th Dec - 4th Jan)",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 1000
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "07:00 AM - 10:00 PM",
+                    "price": 1200
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Football 6 a side",
             "days": [
               {
@@ -34404,11 +34479,11 @@
       },
       "properties": {
         "id": "a267ba21-b57b-4fa1-beb3-2446dd45aec9",
-        "name": "Agira 360 Sportszone",
+        "name": "Agira 360 Sportszone (Circle)",
         "area": "Lingadeeranahalli",
         "address": "D Group, Andrahalli Main Road, 1st Main Road, 2nd Stage, Natakada Channappa Layout, Lingadheeranahalli Halli, Bengaluru, Karnataka - 560091",
         "city": "Bengaluru",
-        "slug": "agira-36-sportszone-lingadeeranahalli-bengaluru",
+        "slug": "agira-36-sportszone-circle-lingadeeranahalli-bengaluru",
         "rating": 5,
         "bookable": true,
         "minPrice": 850,
