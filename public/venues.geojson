@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-27T06:49:13.863Z",
+  "updatedAt": "2026-12-28T07:40:57.442Z",
   "features": [
     {
       "type": "Feature",
@@ -2717,7 +2717,7 @@
         "address": "Backdoor of Geetanjali Olympiad School, Kaverappa Layout, Kadubeesanahalli, Bengaluru, Karnataka - 560103",
         "city": "Bengaluru",
         "slug": "geetanjali-olympiad-sports-arena-kadubeesanahalli-bengaluru",
-        "rating": 3.8,
+        "rating": 3.7,
         "bookable": true,
         "minPrice": 1500,
         "charts": [
@@ -4839,7 +4839,7 @@
         "address": "Whitefield United, Alpine Eco Rd, Chinnapanahalli, Doddanekundi, Doddanekkundi, Bengaluru, Karnataka",
         "city": "Bengaluru",
         "slug": "whitefield-united-doddanekundi-bengaluru",
-        "rating": 3.5,
+        "rating": 3.6,
         "bookable": true,
         "minPrice": 1450,
         "charts": [
@@ -26628,6 +26628,20 @@
         "minPrice": 900,
         "charts": [
           {
+            "name": "Football 7 a side \n(Applicable: 28th Dec - 3rd Jan)",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "11:00 AM - 12:00 AM",
+                    "price": 1400
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Football 7 a side",
             "days": [
               {
@@ -26660,14 +26674,14 @@
             ]
           },
           {
-            "name": "Football 7 a side \n(Applicable: 28th Dec - 3rd Jan)",
+            "name": "Football 5 a side \n(Applicable: 28th Dec - 3rd Jan)",
             "days": [
               {
                 "day": "Monday - Sunday",
                 "times": [
                   {
                     "time": "11:00 AM - 12:00 AM",
-                    "price": 1400
+                    "price": 900
                   }
                 ]
               }
@@ -26699,20 +26713,6 @@
                 "times": [
                   {
                     "time": "12:00 AM - 12:00 AM",
-                    "price": 900
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Football 5 a side \n(Applicable: 28th Dec - 3rd Jan)",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "11:00 AM - 12:00 AM",
                     "price": 900
                   }
                 ]
@@ -31403,7 +31403,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
-                    "price": 1400
+                    "price": 3000
                   }
                 ]
               },
