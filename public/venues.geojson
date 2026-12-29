@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-28T07:40:57.442Z",
+  "updatedAt": "2026-12-29T07:52:55.323Z",
   "features": [
     {
       "type": "Feature",
@@ -5705,7 +5705,7 @@
         "slug": "fortress-arena-sarjapur-road-bengaluru",
         "rating": 4.4,
         "bookable": true,
-        "minPrice": 1200,
+        "minPrice": 1400,
         "charts": [
           {
             "name": "Football 6 a side",
@@ -5715,7 +5715,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
-                    "price": 1200
+                    "price": 1400
                   }
                 ]
               },
@@ -5724,7 +5724,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
-                    "price": 1500
+                    "price": 1600
                   }
                 ]
               },
@@ -5747,7 +5747,7 @@
                 "times": [
                   {
                     "time": "05:00 AM - 11:00 PM",
-                    "price": 2200
+                    "price": 2500
                   }
                 ]
               },
@@ -5756,7 +5756,7 @@
                 "times": [
                   {
                     "time": "12:00 AM - 12:00 AM",
-                    "price": 2200
+                    "price": 2600
                   }
                 ]
               }
@@ -13948,13 +13948,22 @@
         "slug": "leading-sports-kothnur-bengaluru",
         "rating": 4.7,
         "bookable": true,
-        "minPrice": 2000,
+        "minPrice": 1500,
         "charts": [
           {
             "name": "Football 7 a side Outdoor",
             "days": [
               {
-                "day": "Monday - Sunday",
+                "day": "Monday - Thursday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 11:00 PM",
+                    "price": 1500
+                  }
+                ]
+              },
+              {
+                "day": "Friday - Sunday",
                 "times": [
                   {
                     "time": "06:00 AM - 11:00 PM",
@@ -36383,7 +36392,7 @@
         "slug": "blue-tang-sports-club-nagasandra-bengaluru",
         "rating": 4.8,
         "bookable": true,
-        "minPrice": 800,
+        "minPrice": 1000,
         "charts": [
           {
             "name": "Football 7 a side",
@@ -36393,7 +36402,7 @@
                 "times": [
                   {
                     "time": "06:00 AM - 10:00 PM",
-                    "price": 800
+                    "price": 1000
                   }
                 ]
               },
@@ -36402,14 +36411,14 @@
                 "times": [
                   {
                     "time": "06:00 AM - 10:00 PM",
-                    "price": 800
+                    "price": 1000
                   }
                 ]
               }
             ]
           }
         ],
-        "marker-color": "#438df4"
+        "marker-color": "#e7953a"
       }
     },
     {
