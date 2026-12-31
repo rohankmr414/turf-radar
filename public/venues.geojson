@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-30T07:34:40.373Z",
+  "updatedAt": "2026-12-31T07:39:18.266Z",
   "features": [
     {
       "type": "Feature",
@@ -2904,11 +2904,11 @@
                 "times": [
                   {
                     "time": "06:00 AM - 08:00 AM",
-                    "price": 2500
+                    "price": 2000
                   },
                   {
                     "time": "03:00 PM - 11:00 PM",
-                    "price": 2500
+                    "price": 2000
                   }
                 ]
               },
@@ -2916,16 +2916,8 @@
                 "day": "Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 09:00 AM",
-                    "price": 2500
-                  },
-                  {
-                    "time": "09:00 AM - 04:00 PM",
+                    "time": "06:00 AM - 11:00 PM",
                     "price": 2000
-                  },
-                  {
-                    "time": "04:00 PM - 11:00 PM",
-                    "price": 2500
                   }
                 ]
               },
@@ -2933,12 +2925,8 @@
                 "day": "Holiday(s)",
                 "times": [
                   {
-                    "time": "12:00 AM - 04:00 PM",
+                    "time": "12:00 AM - 12:00 AM",
                     "price": 2000
-                  },
-                  {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 2500
                   }
                 ]
               }
@@ -31404,6 +31392,46 @@
             ]
           },
           {
+            "name": "Football 7 a side \n(Applicable: 1st Jan - 31st Dec)",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 10:00 AM",
+                    "price": 1500
+                  },
+                  {
+                    "time": "10:00 AM - 04:00 PM",
+                    "price": 999
+                  },
+                  {
+                    "time": "04:00 PM - 12:00 AM",
+                    "price": 1500
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1500
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1500
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "name": "Football 9 a side",
             "days": [
               {
@@ -35253,7 +35281,7 @@
                   },
                   {
                     "time": "10:00 AM - 05:00 PM",
-                    "price": 800
+                    "price": 850
                   },
                   {
                     "time": "05:00 PM - 12:00 AM",
@@ -35265,16 +35293,8 @@
                 "day": "Saturday - Sunday",
                 "times": [
                   {
-                    "time": "06:00 AM - 10:00 AM",
-                    "price": 1000
-                  },
-                  {
-                    "time": "10:00 AM - 05:00 PM",
+                    "time": "06:00 AM - 12:00 AM",
                     "price": 900
-                  },
-                  {
-                    "time": "05:00 PM - 12:00 AM",
-                    "price": 1000
                   }
                 ]
               },
@@ -35300,16 +35320,12 @@
                 "day": "Monday - Friday",
                 "times": [
                   {
-                    "time": "06:00 AM - 10:00 AM",
-                    "price": 1700
-                  },
-                  {
-                    "time": "10:00 AM - 05:00 PM",
+                    "time": "06:00 AM - 05:00 PM",
                     "price": 1600
                   },
                   {
                     "time": "05:00 PM - 12:00 AM",
-                    "price": 1700
+                    "price": 1650
                   }
                 ]
               },
@@ -35318,15 +35334,15 @@
                 "times": [
                   {
                     "time": "06:00 AM - 10:00 AM",
-                    "price": 1800
+                    "price": 1650
                   },
                   {
                     "time": "10:00 AM - 05:00 PM",
-                    "price": 1800
+                    "price": 1700
                   },
                   {
                     "time": "05:00 PM - 12:00 AM",
-                    "price": 1800
+                    "price": 1650
                   }
                 ]
               },
