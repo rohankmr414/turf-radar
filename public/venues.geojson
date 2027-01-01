@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2026-12-31T07:39:18.266Z",
+  "updatedAt": "2027-01-01T07:51:08.232Z",
   "features": [
     {
       "type": "Feature",
@@ -22,45 +22,6 @@
         "bookable": true,
         "minPrice": 1850,
         "charts": [
-          {
-            "name": "Football 5 a side",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "12:00 AM - 02:00 AM",
-                    "price": 2100
-                  },
-                  {
-                    "time": "05:00 AM - 06:00 PM",
-                    "price": 1850
-                  },
-                  {
-                    "time": "06:00 PM - 12:00 AM",
-                    "price": 2100
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "12:00 AM - 02:00 AM",
-                    "price": 2100
-                  },
-                  {
-                    "time": "05:00 AM - 06:00 PM",
-                    "price": 1850
-                  },
-                  {
-                    "time": "06:00 PM - 12:00 AM",
-                    "price": 2100
-                  }
-                ]
-              }
-            ]
-          },
           {
             "name": "Football 5 a side \n(Applicable: 1st Jan - 31st Dec)",
             "days": [
@@ -101,22 +62,22 @@
             ]
           },
           {
-            "name": "Football 7 a side",
+            "name": "Football 5 a side",
             "days": [
               {
                 "day": "Monday - Sunday",
                 "times": [
                   {
                     "time": "12:00 AM - 02:00 AM",
-                    "price": 3250
+                    "price": 2100
                   },
                   {
                     "time": "05:00 AM - 06:00 PM",
-                    "price": 2950
+                    "price": 1850
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 3250
+                    "price": 2100
                   }
                 ]
               },
@@ -125,15 +86,15 @@
                 "times": [
                   {
                     "time": "12:00 AM - 02:00 AM",
-                    "price": 3250
+                    "price": 2100
                   },
                   {
                     "time": "05:00 AM - 06:00 PM",
-                    "price": 2950
+                    "price": 1850
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 3250
+                    "price": 2100
                   }
                 ]
               }
@@ -179,22 +140,22 @@
             ]
           },
           {
-            "name": "Football 9 a side",
+            "name": "Football 7 a side",
             "days": [
               {
                 "day": "Monday - Sunday",
                 "times": [
                   {
                     "time": "12:00 AM - 02:00 AM",
-                    "price": 6450
+                    "price": 3250
                   },
                   {
                     "time": "05:00 AM - 06:00 PM",
-                    "price": 5800
+                    "price": 2950
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 6450
+                    "price": 3250
                   }
                 ]
               },
@@ -203,15 +164,15 @@
                 "times": [
                   {
                     "time": "12:00 AM - 02:00 AM",
-                    "price": 6450
+                    "price": 3250
                   },
                   {
                     "time": "05:00 AM - 06:00 PM",
-                    "price": 5800
+                    "price": 2950
                   },
                   {
                     "time": "06:00 PM - 12:00 AM",
-                    "price": 6450
+                    "price": 3250
                   }
                 ]
               }
@@ -251,6 +212,45 @@
                   {
                     "time": "06:00 PM - 12:00 AM",
                     "price": 6750
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 9 a side",
+            "days": [
+              {
+                "day": "Monday - Sunday",
+                "times": [
+                  {
+                    "time": "12:00 AM - 02:00 AM",
+                    "price": 6450
+                  },
+                  {
+                    "time": "05:00 AM - 06:00 PM",
+                    "price": 5800
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 6450
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "12:00 AM - 02:00 AM",
+                    "price": 6450
+                  },
+                  {
+                    "time": "05:00 AM - 06:00 PM",
+                    "price": 5800
+                  },
+                  {
+                    "time": "06:00 PM - 12:00 AM",
+                    "price": 6450
                   }
                 ]
               }
@@ -16066,113 +16066,6 @@
         "minPrice": 600,
         "charts": [
           {
-            "name": "Football Medium \n(Applicable: 5th Oct - 31st Dec)",
-            "days": [
-              {
-                "day": "Monday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 05:00 PM",
-                    "price": 600
-                  },
-                  {
-                    "time": "05:00 PM - 06:00 PM",
-                    "price": 1000
-                  },
-                  {
-                    "time": "06:00 PM - 10:30 PM",
-                    "price": 800
-                  }
-                ]
-              },
-              {
-                "day": "Tuesday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 05:00 PM",
-                    "price": 600
-                  },
-                  {
-                    "time": "05:00 PM - 06:00 PM",
-                    "price": 1000
-                  },
-                  {
-                    "time": "06:00 PM - 07:00 PM",
-                    "price": 1100
-                  },
-                  {
-                    "time": "07:00 PM - 10:30 PM",
-                    "price": 800
-                  }
-                ]
-              },
-              {
-                "day": "Wednesday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 05:00 PM",
-                    "price": 600
-                  },
-                  {
-                    "time": "05:00 PM - 06:00 PM",
-                    "price": 1000
-                  },
-                  {
-                    "time": "06:00 PM - 10:30 PM",
-                    "price": 800
-                  }
-                ]
-              },
-              {
-                "day": "Thursday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 05:00 PM",
-                    "price": 600
-                  },
-                  {
-                    "time": "05:00 PM - 06:00 PM",
-                    "price": 1000
-                  },
-                  {
-                    "time": "06:00 PM - 07:00 PM",
-                    "price": 1100
-                  },
-                  {
-                    "time": "07:00 PM - 10:30 PM",
-                    "price": 800
-                  }
-                ]
-              },
-              {
-                "day": "Friday - Sunday",
-                "times": [
-                  {
-                    "time": "05:00 AM - 04:30 PM",
-                    "price": 1100
-                  },
-                  {
-                    "time": "04:30 PM - 06:00 PM",
-                    "price": 1600
-                  },
-                  {
-                    "time": "06:00 PM - 11:00 PM",
-                    "price": 1100
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "05:00 AM - 10:00 PM",
-                    "price": 1000
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Football Medium",
             "days": [
               {
@@ -17149,7 +17042,7 @@
                     "price": 900
                   },
                   {
-                    "time": "10:00 AM - 04:00 PM",
+                    "time": "10:00 AM - 05:00 PM",
                     "price": 900
                   },
                   {
@@ -27431,39 +27324,8 @@
         "slug": "all-stars-sports-arena-jakkur-bengaluru",
         "rating": 4.5,
         "bookable": true,
-        "minPrice": 999,
+        "minPrice": 1100,
         "charts": [
-          {
-            "name": "Football 5 a side \n(Applicable: 22nd Dec - 31st Dec)",
-            "days": [
-              {
-                "day": "Monday - Sunday",
-                "times": [
-                  {
-                    "time": "05:30 AM - 01:30 PM",
-                    "price": 999
-                  },
-                  {
-                    "time": "02:00 PM - 10:00 PM",
-                    "price": 999
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "05:30 AM - 01:30 PM",
-                    "price": 999
-                  },
-                  {
-                    "time": "02:00 PM - 10:00 PM",
-                    "price": 999
-                  }
-                ]
-              }
-            ]
-          },
           {
             "name": "Football 5 a side",
             "days": [
@@ -27528,7 +27390,7 @@
             ]
           }
         ],
-        "marker-color": "#438df4"
+        "marker-color": "#e7953a"
       }
     },
     {
@@ -28217,7 +28079,7 @@
         "slug": "hennur-indoor-sports-centre-chikkagubbi-bengaluru",
         "rating": 4.8,
         "bookable": true,
-        "minPrice": 500,
+        "minPrice": 600,
         "charts": [
           {
             "name": "Football 6 a side",
@@ -28227,11 +28089,11 @@
                 "times": [
                   {
                     "time": "06:00 AM - 05:00 PM",
-                    "price": 500
+                    "price": 600
                   },
                   {
                     "time": "05:00 PM - 10:00 PM",
-                    "price": 600
+                    "price": 750
                   }
                 ]
               },
@@ -28240,11 +28102,11 @@
                 "times": [
                   {
                     "time": "06:00 AM - 05:00 PM",
-                    "price": 500
+                    "price": 600
                   },
                   {
                     "time": "05:00 PM - 10:00 PM",
-                    "price": 600
+                    "price": 750
                   }
                 ]
               }
@@ -31352,46 +31214,6 @@
         "minPrice": 299,
         "charts": [
           {
-            "name": "Football 7 a side",
-            "days": [
-              {
-                "day": "Monday - Friday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 10:00 AM",
-                    "price": 1000
-                  },
-                  {
-                    "time": "10:00 AM - 04:00 PM",
-                    "price": 299
-                  },
-                  {
-                    "time": "04:00 PM - 12:00 AM",
-                    "price": 1000
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 12:00 AM",
-                    "price": 1400
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "06:00 AM - 12:00 AM",
-                    "price": 1400
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Football 7 a side \n(Applicable: 1st Jan - 31st Dec)",
             "days": [
               {
@@ -31426,6 +31248,46 @@
                   {
                     "time": "06:00 AM - 12:00 AM",
                     "price": 1500
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Football 7 a side",
+            "days": [
+              {
+                "day": "Monday - Friday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 10:00 AM",
+                    "price": 1000
+                  },
+                  {
+                    "time": "10:00 AM - 04:00 PM",
+                    "price": 299
+                  },
+                  {
+                    "time": "04:00 PM - 12:00 AM",
+                    "price": 1000
+                  }
+                ]
+              },
+              {
+                "day": "Saturday - Sunday",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1400
+                  }
+                ]
+              },
+              {
+                "day": "Holiday(s)",
+                "times": [
+                  {
+                    "time": "06:00 AM - 12:00 AM",
+                    "price": 1400
                   }
                 ]
               }
