@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "updatedAt": "2027-01-01T07:51:08.232Z",
+  "updatedAt": "2027-01-02T07:27:43.933Z",
   "features": [
     {
       "type": "Feature",
@@ -5281,7 +5281,11 @@
                 "day": "Monday - Thursday",
                 "times": [
                   {
-                    "time": "05:00 AM - 06:00 PM",
+                    "time": "05:00 AM - 07:00 AM",
+                    "price": 1500
+                  },
+                  {
+                    "time": "07:00 AM - 06:00 PM",
                     "price": 1300
                   },
                   {
@@ -5294,7 +5298,11 @@
                 "day": "Friday - Sunday",
                 "times": [
                   {
-                    "time": "05:00 AM - 06:00 PM",
+                    "time": "05:00 AM - 07:00 AM",
+                    "price": 1800
+                  },
+                  {
+                    "time": "07:00 AM - 06:00 PM",
                     "price": 1500
                   },
                   {
@@ -17087,38 +17095,6 @@
         "minPrice": 800,
         "charts": [
           {
-            "name": "Football 5 a side \n(Applicable: 25th Dec - 1st Jan)",
-            "days": [
-              {
-                "day": "Monday - Friday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 10:00 PM",
-                    "price": 800
-                  }
-                ]
-              },
-              {
-                "day": "Saturday - Sunday",
-                "times": [
-                  {
-                    "time": "06:00 AM - 10:00 PM",
-                    "price": 1000
-                  }
-                ]
-              },
-              {
-                "day": "Holiday(s)",
-                "times": [
-                  {
-                    "time": "06:00 AM - 10:00 PM",
-                    "price": 1000
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "name": "Football 5 a side",
             "days": [
               {
@@ -23387,7 +23363,7 @@
         "address": "143B, Chetana Vihara,  BNR Road, Opposite to Nordson, Bommasandra Industrial area, Hebbagodi",
         "city": "Bengaluru",
         "slug": "mythri-sports-academy-electronic-city-bengaluru",
-        "rating": 4.4,
+        "rating": 4.3,
         "bookable": true,
         "minPrice": 900,
         "charts": [
